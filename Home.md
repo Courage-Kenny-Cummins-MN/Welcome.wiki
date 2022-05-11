@@ -1,7 +1,7 @@
 # Welcome to the Cummins Assistive Technology Wiki!  
 This repository contains information regarding the Toy Modifications that we do for Courge Kenny. Please see the links below for available resources
 
-[Modification Instructions](modification_instructions)  
+[Modification Instructions](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/modification_instructions)  
 [3D Printed Designs](3d_printed_design)  
 
 ## Other AT Websites
