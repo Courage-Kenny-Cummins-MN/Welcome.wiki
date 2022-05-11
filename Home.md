@@ -2,9 +2,11 @@
 This repository contains information regarding the Toy Modifications that we do for Courge Kenny. Please see the links below for available resources
 
 [Modification Instructions](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Modification-Instructions)  
-[3D Printed Designs](3d_printed_design)  
 
-## Other AT Websites
+# 3D Printed Designs  
+* [Bear Claw Feeding Adapter](https://github.com/Courage-Kenny-Cummins-MN/Bear-Claw-Feeding-Adapter)  
+
+# Other AT Websites
   * [AT Engineering](http://atengineeringmn.com) - Local MN company that does custom projects along with a few standard items
 
   * [Limited Mobility Solutions](https://limitedmobility.solutions/) - Do customer bed controllers that are voice activated using Amazon Alexa and Google devices
