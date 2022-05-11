@@ -1,4 +1,3 @@
-# Adapted-Controller
 Instructions for Adapting a controller
 
 A client requested some adaptations to a PS4 controller. The problem is that they couldn't press the “buttons” on the small joysticks. It was asked if we could add two jacks to accept capability switches for easier actuation of these two actions.
