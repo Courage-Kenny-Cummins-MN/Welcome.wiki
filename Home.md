@@ -1,8 +1,8 @@
 # Welcome to the Cummins Assistive Technology Wiki!  
 This repository contains information regarding the Toy Modifications that we do for Courge Kenny. Please see the links below for available resources
 
-[Modification Instructions](modification_instructions.md)  
-[3D Printed Designs](3d_printed_design.md)  
+[Modification Instructions](modification_instructions)  
+[3D Printed Designs](3d_printed_design)  
 
 ## Other AT Websites
   * [AT Engineering](http://atengineeringmn.com) - Local MN company that does custom projects along with a few standard items
