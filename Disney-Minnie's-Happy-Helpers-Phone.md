@@ -1,5 +1,3 @@
-# Disney Minnie's Happy Helpers Phone
-
 ![image](https://user-images.githubusercontent.com/35939404/167953539-389cb31e-201b-4aec-8f52-3fe35189a083.png)  
 ![image](https://user-images.githubusercontent.com/35939404/167953572-efd745f2-6c9f-478b-bae2-b68f1bd815a9.png)  
 ![image](https://user-images.githubusercontent.com/35939404/167953598-c5d924ac-22ea-400d-a3f0-18978d4d7024.png)  
