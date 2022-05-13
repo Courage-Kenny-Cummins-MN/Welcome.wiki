@@ -25,6 +25,7 @@ Unmodifiable toys:
 * [Infrared bed controller](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Infrared-bed-controller---paired-with-Alexa-device-and-Harmony-IR-controller)  
 * [Alexa Controlled Nurse Call (WiFi)](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Alexa-Controlled-Nurse-Call-Using-WiFi-and-Tasmota)  
 * [Alexa Controlled Nurse Call (Zigbee)](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Alexa-Controlled-Nurse-Call-(Zigbee))  
+* [Switch-It](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Switch-it)  
   
   
 ## 3D Printed Designs  
