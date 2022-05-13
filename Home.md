@@ -5,6 +5,8 @@ This repository contains information regarding the Toy Modifications that we do 
 
 # 3D Printed Designs  
 * [Bear Claw Feeding Adapter](https://github.com/Courage-Kenny-Cummins-MN/Bear-Claw-Feeding-Adapter)  
+* [Stick-It Hold Strap](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Stick-It-Hold-Strap)  
+
 
 # Other AT Websites
   * [Learn To Solder](https://www.makerspaces.com/how-to-solder/)
