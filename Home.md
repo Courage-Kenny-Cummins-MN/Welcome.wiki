@@ -1,15 +1,35 @@
 # Welcome to the Cummins Assistive Technology Wiki!  
 This repository contains information regarding the Toy Modifications that we do for Courge Kenny. Please see the links below for available resources
+  
+## Modification Instructions
+Most of what our group does is to modify existing items so that people with disabilities can better use the device. Often times this means adding a 3.5mm headphone jack for use with common capability switches. Other times it means we take something that starts out with one purpose and we change it to have a completely different purpose.  
+  
+A couple of projects we do in our group sessions are to take a common battery powered closet light and transform them into low cost capability switches. We have two versions… the first is momentary, meaning you have to hold it as long as you want the switch to be “on”. The other one is a latching switch, allowing the user to release the pressure on the switch but having the action continue. A second press on the switch will toggle the switch back to an off position thus discontinuing whatever action was being controlled. These are two of very few project where we have written out instructions.  
+  
+Low cost capability switch - momentary  
+Low cost capability switch - latching  
+  
+Here are instructions for a few more items that we modify.  
+  
+* [Adapted Controller](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Adapted-Controller)  
+* [Disney Minnie's Happy Helpers Phone](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Disney-Minnie's-Happy-Helpers-Phone)  
+* [Fisher Price Bright Beats BeatBelle](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Bright-Beats-BeatBelle)  
+* [Two Button RC Car](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Two-Button-RC-Car)  
+* [Fisher Price Coffee Cup](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Coffee-Cup)  
+* [Fisher Price Learning Lamp](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Learning-Lamp)  
+* [Fisher Price BeatBo](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-BeatBo)  
+* [Fisher Price Soothe and Glow Seahorse](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Soothe-and-Glow-Seahorse)  
 
-[Modification Instructions](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Modification-Instructions)  
+Unmodifiable toys:  
+* [Fisher Price Musical Moose](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Musical-Moose)
 
-# 3D Printed Designs  
+## 3D Printed Designs  
 * [Bear Claw Feeding Adapter](https://github.com/Courage-Kenny-Cummins-MN/Bear-Claw-Feeding-Adapter)  
 * [Stick-It Hold Strap](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Stick-It-Hold-Strap)  
 * [Tripod Mount Adapter](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Tripod-Mount-Adapter)  
 * [Brush Handle](https://github.com/Courage-Kenny-Cummins-MN/Brush-Handle)  
 
-# Other AT Websites
+## Other AT Websites
   * [Learn To Solder](https://www.makerspaces.com/how-to-solder/)
 
   * [AT Engineering](http://atengineeringmn.com) - Local MN company that does custom projects along with a few standard items
