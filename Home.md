@@ -23,7 +23,11 @@ Here are instructions for a few more items that we modify.
 
 Unmodifiable toys:  
 * [Fisher Price Musical Moose](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Musical-Moose)
-
+  
+## Electronics  
+* [Infrared bed controller](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Infrared-bed-controller---paired-with-Alexa-device-and-Harmony-IR-controller)  
+  
+  
 ## 3D Printed Designs  
 * [Bear Claw Feeding Adapter](https://github.com/Courage-Kenny-Cummins-MN/Bear-Claw-Feeding-Adapter)  
 * [Stick-It Hold Strap](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Stick-It-Hold-Strap)  
