@@ -7,7 +7,7 @@ This repository contains information regarding the Toy Modifications that we do 
 * [Bear Claw Feeding Adapter](https://github.com/Courage-Kenny-Cummins-MN/Bear-Claw-Feeding-Adapter)  
 
 # Other AT Websites
-* [Learn To Solder](https://www.makerspaces.com/how-to-solder/)
+  * [Learn To Solder](https://www.makerspaces.com/how-to-solder/)
 
   * [AT Engineering](http://atengineeringmn.com) - Local MN company that does custom projects along with a few standard items
 
