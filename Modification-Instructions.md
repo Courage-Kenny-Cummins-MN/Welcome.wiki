@@ -11,4 +11,4 @@ Here are instructions for a few more items that we modify.
 * [Disney Minnie's Happy Helpers Phone](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Disney-Minnie's-Happy-Helpers-Phone)  
 
 Unmodifiable toys:  
-* [Fisher Price Musical Moose]()
+* [Fisher Price Musical Moose](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Musical-Moose)
