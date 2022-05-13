@@ -13,6 +13,8 @@ Here are instructions for a few more items that we modify.
 * [Two Button RC Car](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Two-Button-RC-Car)  
 * [Fisher Price Coffee Cup](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Coffee-Cup)  
 * [Fisher Price Learning Lamp](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Learning-Lamp)  
+* [Fisher Price BeatBo](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-BeatBo)  
+* [Fisher Price Soothe and Glow Seahorse]()  
 
 Unmodifiable toys:  
 * [Fisher Price Musical Moose](https://github.com/Courage-Kenny-Cummins-MN/Welcome/wiki/Fisher-Price-Musical-Moose)
